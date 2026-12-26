@@ -12,14 +12,14 @@ public class ShakeTweaksConfig extends Config {
     }
 
     @Switch(
-        title = "Remove Screen Bobbing",
-        description = "While using View Bobbing, only remove the view aspect but have the hand still bounce around."
+        title = "shaketweaks.config.remove-view-bobbing",
+        description = "shaketweaks.config.remove-view-bobbing.description"
     )
     public boolean removeViewBobbing;
 
     @Switch(
-        title = "Remove Map Bobbing",
-        description = "While using View Bobbing, remove the hand bobbing when holding a map."
+        title = "shaketweaks.config.map-bobbing",
+        description = "shaketweaks.config.map-bobbing.description"
     )
     public boolean mapBobbing;
 }
