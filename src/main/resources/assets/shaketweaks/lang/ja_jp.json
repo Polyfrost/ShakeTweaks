@@ -1,0 +1,6 @@
+{
+  "shaketweaks.config.remove-view-bobbing": "画面の揺れをなくす",
+  "shaketweaks.config.remove-view-bobbing.description": "視点の揺れが有効なとき、視点側の揺れだけを取り除き、手の揺れはそのまま残します。",
+  "shaketweaks.config.map-bobbing": "地図使用時の手の揺れをなくす",
+  "shaketweaks.config.map-bobbing.description": "視点の揺れが有効なとき、地図を持っている間の手の揺れを取り除きます。"
+}

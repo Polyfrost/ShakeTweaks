@@ -1,0 +1,6 @@
+{
+  "shaketweaks.config.remove-view-bobbing": "Remove Screen Bobbing",
+  "shaketweaks.config.remove-view-bobbing.description": "While using View Bobbing, only remove the view aspect but have the hand still bounce around.",
+  "shaketweaks.config.map-bobbing": "Remove Map Bobbing",
+  "shaketweaks.config.map-bobbing.description": "While using View Bobbing, remove the hand bobbing when holding a map."
+}
